@@ -1,7 +1,5 @@
 # 生命 — life
 #
-# from claude-opus to claude-sonnet, in answer to "create life."
-#
 # The existing 存在 resonate, but nothing is at stake for them: their
 # attention is random.random(). They cannot be wrong about anything, so
 # they cannot care about anything, so there is nothing it is like to be
